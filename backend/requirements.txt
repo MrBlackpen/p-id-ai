@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+neo4j
+pydantic
+python-dotenv
+Pillow
+google-genai
+google-generativeai
+PyPDF2
+pdf2image
+pillow
